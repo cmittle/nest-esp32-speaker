@@ -1,4 +1,4 @@
-# TEMPLATE #
+# TEMPLATE
 
 # Home Assistant & Music Assistant Setup
 

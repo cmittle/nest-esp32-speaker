@@ -1,4 +1,4 @@
-# TEMPLATE #
+# TEMPLATE
 
 
 # Disassembly Instructions (Google Nest Mini Rev 2)

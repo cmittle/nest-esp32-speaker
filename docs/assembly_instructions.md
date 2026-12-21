@@ -1,4 +1,4 @@
-# TEMPLATE #
+# TEMPLATE
 
 # Assembly Instructions
 
