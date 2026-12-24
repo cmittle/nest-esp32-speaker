@@ -23,7 +23,7 @@ Local-first ESPHome media players built from gutted Google Nest Mini's, a Seeed 
 ## Security & Per-Unit Keys
 
 When flashing these ESP32-S3's on initial setup I have to create a unique 32-byte base64 `api.encryption.key` 
-
+T
 **NEED TO CONFIRM THIS PROCESS** generated locally (for example, `openssl rand -base64 32`). Never commit `secrets.yaml`, compiled `.bin` files, or your unit-to-key inventory to Git.
 
 ## Quick Start
