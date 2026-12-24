@@ -2,6 +2,11 @@
 
 Local-first ESPHome media players built from gutted Google Nest Mini's, a Seeed Studio XIAO ESP32-S3, and a MAX98357A I2S amplifier. I started this project to keep good speaker enclosures out of landfills and run them offline with Home Assistant and Music Assistant without internet / service requirements.
 
+## Latest update
+1. 2026-12-23: 
+    * Removed wrong ESP32-S3 installed XIAO ESP32-S3, had to install wifi antenna, connected to HA/MA and worked as expected.
+    * Slight problems with 3D models, sort of works, but need to refine. Redesigned and uploaded, but not tested, printing now.
+
 ## What's in This Repo
 
 - `docs/` Here I will place wiring diagrams, installation procedures, pictures of disassembly / reassembly, etc...

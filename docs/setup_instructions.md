@@ -2,6 +2,14 @@
 
 # Home Assistant & Music Assistant Setup
 
-1. Adopt the ESPHome device in Home Assistant using its per-unit encryption key.
-2. Add the media player to Music Assistant.
-3. Configure stereo pairing and left/right channel routing inside Music Assistant.
+1. Plug in with USB-C cord
+2. Using phone connect to AP called "nest_ESP32_speaker_setup" with password testTEST
+    * Your phone may complain about not having internet when connected to this AP but accept it and stay connected
+3. It should automatically take you to a basic AP webpage, if it doesn't launch automatically go to 192.168.4.1 in your web browser.
+4. On this AP webpage you will see all detected wireless networks in your area, similar to connecting with any other wireless device. Select the one you want it to connect to, enter the password and press enter.
+    * After pressing enter the speaker will no longer host the access point so your phone should disconnect from the nest_ESP32_speaker_setup network and reconnect to the chosen network
+3. Check Devices Discovered and find it in the list and clickon it
+4. Asked if you want to add to HA, choose YES
+5. Enter encription key here to complete this task.
+6. Add as player in Media Assistant
+7. Configure within HA / MA as desired.
