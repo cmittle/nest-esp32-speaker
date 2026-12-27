@@ -1,0 +1,70 @@
+# Board: Generic ESP32-S3 Board (Generic)
+# Definition: definitions/boards/generic-esp32s3/manifest.yaml
+
+esphome:
+  name: nest-esp32-retrofit
+  friendly_name: Nest ESP32 Retrofit
+  name_add_mac_suffix: true
+  project:
+    name: chicktronics.nest_retro_v1
+    version: "1.0.0"
+
+esp32:
+  board: esp32-s3-devkitc-1
+  variant: esp32s3
+  flash_size: 8MB
+  framework:
+    type: esp-idf
+psram:
+  mode: octal
+  speed: 80MHz
+
+logger:
+
+api:
+  encryption:
+    #Insert encription key here run: "openssl rand -base64 32" in command line to get a unique key
+    key: ••••••••
+
+ota:
+  - platform: esphome
+
+wifi:
+  
+  ap:
+    ssid: nest-esp32-retr Fallback Hotspot
+    password: ••••••••
+    ap_timeout: 60s #can change, default is 90s
+    
+captive_portal:
+
+i2s_audio:
+  i2s_lrclk_pin: GPIO1   # D0
+  i2s_bclk_pin: GPIO2    # D1
+
+speaker:
+  - platform: i2s_audio
+    id: nest_i2s_speaker
+    dac_type: external
+    i2s_dout_pin: GPIO4  # D3
+    channel: stereo
+    sample_rate: 48000
+    bits_per_sample: 16bit
+    
+  - platform: mixer
+    id: nest_mixer
+    output_speaker: nest_i2s_speaker
+    num_channels: 2
+    source_speakers:
+      - id: media_source_speaker
+        timeout: never
+      - id: announcement_source_speaker
+        timeout: never
+
+media_player:
+  - platform: speaker
+    name: "Nest Speaker"
+    media_pipeline:
+      speaker: media_source_speaker
+    announcement_pipeline:
+      speaker: announcement_source_speaker
