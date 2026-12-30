@@ -1,6 +1,8 @@
 # nest-esp32-speaker
-
 Local-first ESPHome media players built from gutted Google Nest Mini's, a Seeed Studio XIAO ESP32-S3, and a MAX98357A I2S amplifier. I started this project to keep good speaker enclosures out of landfills and run them offline with Home Assistant and Music Assistant without internet / service requirements.
+
+## Scope
+This project will make use of the speaker only, and currently does not have any way to keep use of the microphone / voice assistant features.  That's something that may be added later with the use of Seeed Studio XIAO reSpeaker found [here](https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-XIAO-ESP32S3-Plus-p-7089.html)
 
 ## Latest update
 1.  2026-12-29
@@ -20,7 +22,7 @@ Local-first ESPHome media players built from gutted Google Nest Mini's, a Seeed 
 
 ## Hardware & Architecture
 
-- **MCU:** Seeed Studio XIAO ESP32-S3 (8 MB Flash/PSRAM, `esp-idf` framework) - I purchase these directly from Seeed Studio https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html be sure to purchas a simple wifi antenna at the same time https://www.seeedstudio.com/2-4GHz-FPC-Antenna-1-16dBi-for-XIAO-ESP32S3-p-6440.html 
+- **MCU:** Seeed Studio XIAO ESP32-S3 (8 MB Flash/PSRAM, `esp-idf` framework) - I purchase these directly from Seeed Studio https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html be sure to purchase a simple wifi antenna at the same time https://www.seeedstudio.com/2-4GHz-FPC-Antenna-1-16dBi-for-XIAO-ESP32S3-p-6440.html 
 - **Amp:** MAX98357A I2S amplifier (`LRC=GPIO1`, `BCLK=GPIO2`, `DIN=GPIO4`) - I find these from AliExpress for cheap because I figure wherever else I would buy them they would also be coming from the same source.
 - **Audio & grouping:** `i2s_audio`, `mixer`, and `media_player` in ESPHome; stereo pairing and left/right routing live in Music Assistant rather than extra firmware switches.
 

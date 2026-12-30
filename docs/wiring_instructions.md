@@ -18,7 +18,7 @@
 1. MAX98357A (Amplifier) to ESP32-S3 (Brain)
 - `LRC` → `GPIO1` `(D0)`  =Blue wire
 - `BCLK` → `GPIO2` `(D1)`  =White wire
-- `DIN` → `GPIO4` `(D3)`   =Yello wire
+- `DIN` → `GPIO4` `(D3)`   =Yellow wire
 - `VIN` → `5V`      =Red wire
 - `GND` → `GND`     =Black wire
 2. Nest speaker to Amplifier output
@@ -50,4 +50,4 @@
     - ![Install Molex](assets/wiring_install_molex.png)
 
 ## Finished with wiring
-YOu're now finished with the wiring process and ready to take this to the next step with /docs/assembly_instructions.md
+You're now finished with the wiring process and ready to take this to the next step with /docs/assembly_instructions.md

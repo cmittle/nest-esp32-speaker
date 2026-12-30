@@ -32,7 +32,7 @@
 7. Locate the 3 screws securing the small pcb in the base. Using your T6 driver remove these screws and set aside for later.
    - ![Remove power input board](assets/disassembly_remove_power_board.png)
    - ![Set power board aside](assets/disassembly_set_power_board_aside.png)
-8. Locate 4 post screws (shoulder screws) that locked cover on to base. Remove these with your T6 driver and set aside for later. [!IMPORTANT!] Do NOT loose these, they will be reused with our own 3D printed based.
+8. Locate 4 post screws (shoulder screws) that locked cover on to base. Remove these with your T6 driver and set aside for later. [!IMPORTANT!] Do NOT lose these, they will be reused with our own 3D printed based.
    - ![Remove post screws](assets/disassembly_remove_post_screws.png)
    - ![Set aside post screws](assets/disassembly_set_aside_post_screws.png)
 9. Moving back to the top now.  Look at the bottom side and find the 4 screws within the mounting holes.
