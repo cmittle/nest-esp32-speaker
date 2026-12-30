@@ -43,6 +43,7 @@ When flashing these ESP32-S3's on initial setup I have to create a unique 32-byt
 5. Install all of the subcomponents together as stated in [docs/assembly_instructions.md](docs/assembly_instructions.md).
 6. Flash ESP32-S3 with ESPHome follow instructions in [docs/flash_instructions.md](docs/flash_instructions.md)
 7. Setup and import into Home Assistant & Music Assistant follow instructions in [docs/setup_instructions.md](docs/setup_instructions.md)
+8.  See [troubleshooting.md](docs/troubleshooting.md) if you encounter problems after initial setup in HA.
 
 ## Status & Licensing
 

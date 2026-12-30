@@ -8,8 +8,10 @@
 3. It should automatically take you to a basic AP webpage, if it doesn't launch automatically go to 192.168.4.1 in your web browser.
 4. On this AP webpage you will see all detected wireless networks in your area, similar to connecting with any other wireless device. Select the one you want it to connect to, enter the password and press enter.
     * After pressing enter the speaker will no longer host the access point so your phone should disconnect from the nest_ESP32_speaker_setup network and reconnect to the chosen network
-3. Check Devices Discovered and find it in the list and clickon it
-4. Asked if you want to add to HA, choose YES
-5. Enter encription key here to complete this task.
-6. Add as player in Media Assistant
-7. Configure within HA / MA as desired.
+5. Check Devices Discovered and find it in the list and click on it
+6. Asked if you want to add to HA, choose YES
+7. Enter encription key here to complete this task.
+8. Add as media player in Media Assistant
+9. Configure within HA / MA as desired.
+
+Note: See [troubleshooting.md](docs/troubleshooting.md) if you encounter problems.
