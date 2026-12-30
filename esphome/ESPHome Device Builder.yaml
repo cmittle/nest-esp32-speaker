@@ -32,7 +32,7 @@ ota:
 wifi:
   
   ap:
-    ssid: nest-esp32-retr Fallback Hotspot
+    ssid: nest-esp32-retro  #Fallback Hotspot
     password: ••••••••
     ap_timeout: 60s #can change, default is 90s
     
