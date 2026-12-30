@@ -1,10 +1,15 @@
-# TEMPLATE
-
-
 # Disassembly Instructions (Google Nest Mini Rev 2)
-
 > [!NOTE]
 > Save all items in a plastic bag until you've got the reassembled speaker up and working.
+
+## Hardware BOM
+1. Existing Google Nest Mini Speaker V2 (see step 1 to confirm V2).
+
+## Tools BOM
+1. T6 torx bit and driver
+2. Small flat head screwdriver
+3. Needle nose pliers
+4. Plastic bag
 
 ## Steps
 1. Assess Nest speaker. These instructions are written exclusively for V2 of the speaker which you can identify by looking at the power plug.      
