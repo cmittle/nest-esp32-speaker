@@ -3,9 +3,13 @@
 Local-first ESPHome media players built from gutted Google Nest Mini's, a Seeed Studio XIAO ESP32-S3, and a MAX98357A I2S amplifier. I started this project to keep good speaker enclosures out of landfills and run them offline with Home Assistant and Music Assistant without internet / service requirements.
 
 ## Latest update
-1. 2026-12-23: 
-    * Removed wrong ESP32-S3 installed XIAO ESP32-S3, had to install wifi antenna, connected to HA/MA and worked as expected.
-    * Slight problems with 3D models, sort of works, but need to refine. Redesigned and uploaded, but not tested, printing now.
+1.  2026-12-29
+    *   New 3D models worked well in PLA. PETG coming for improved longevity.
+    *   Some choppiness in playback, but resolved by securing antenna inside of nest_base, shortening leads on speaker, and twisting speaker leads during reinstallation. Considering 16V 220uf cap as well. Need to test at high volume to see if there is any chopping from power instability.
+2.  2026-12-23: 
+    *   Removed test ESP32-S3 (not XIAO) and installed preferred XIAO ESP32-S3, had to install wifi antenna, connected to HA/MA and worked as expected.
+    *   Slight problems with 3D models, sort of works, but need to refine. Redesigned and uploaded, but not tested, printing now.
+
 
 ## What's in This Repo
 
@@ -22,23 +26,21 @@ Local-first ESPHome media players built from gutted Google Nest Mini's, a Seeed 
 
 ## Security & Per-Unit Keys
 
-When flashing these ESP32-S3's on initial setup I have to create a unique 32-byte base64 `api.encryption.key` 
-T
-**NEED TO CONFIRM THIS PROCESS** generated locally (for example, `openssl rand -base64 32`). Never commit `secrets.yaml`, compiled `.bin` files, or your unit-to-key inventory to Git.
+When flashing these ESP32-S3's on initial setup I have to create a unique 32-byte base64 `api.encryption.key` generated locally by typing this in command line `openssl rand -base64 32`. 
 
 ## Quick Start
-1. Print the **Nest_Base** and **board_retainer_plate** files in your preferred color/material/settings.
+1. Print the **Nest_Base** and **board_retainer_plate** found in [hardware/](hardware/) in your preferred color/material/settings.
      * *Note:   For the base consider print quality based on if it will be visible or hidden.*
-2. Start disassembly of the existing Google Nest Mini Speaker (rev 2) following the disassembly instructions found in /docs.
+2. Start disassembly of the existing Google Nest Mini Speaker (rev 2) following the disassembly instructions found at [docs/disassembly_instructions.md](docs/disassembly_instructions.md)
     * *Note:    Take care to save all of the screws until reassembly is completed, we will reuse some of them.*
-3. Wire the XIAO ESP32S3 and MAX98357A following the `docs/wiring_instructions.md`
+3. Wire the XIAO ESP32S3 and MAX98357A following the [docs/wiring_instructions.md](docs/wiring_instructions.md)
 4. Collect all subassemblies from above steps 1 - 3:
     * Nest_Base & board_retainer_plate - 3D printed
     * Speaker body and cap from Google Nest Mini disassembly
     * Wired board assembly
-5. Install all of the subcomponents together as stated in `docs/assembly_instructions.md`.
-6. Flash ESP32-S3 with ESPHome follow instructions in `docs/flash_instructions.md`
-7. Setup and import into Home Assistant & Music Assistant follow instructions in `docs/setup_instructions.md`
+5. Install all of the subcomponents together as stated in [docs/assembly_instructions.md](docs/assembly_instructions.md).
+6. Flash ESP32-S3 with ESPHome follow instructions in [docs/flash_instructions.md](docs/flash_instructions.md)
+7. Setup and import into Home Assistant & Music Assistant follow instructions in [docs/setup_instructions.md](docs/setup_instructions.md)
 
 ## Status & Licensing
 
