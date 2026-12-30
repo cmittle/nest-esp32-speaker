@@ -54,3 +54,6 @@ Work in progress — bench testing in progress.
 | Firmware & YAML           | `esphome/`            | [MIT](LICENSE) |
 | 3D Models & Hardware      | `hardware/`           | [CERN-OHL-P v2](hardware/LICENSE) |
 | Documentation & Photos    | `docs/`, `README.md`  | [CC BY 4.0](docs/LICENSE) |
+
+## AI note
+I used Gemini to help me identify hardware and advise on yaml creation. Everything that was suggested was vetted and tested in our real samples in our house and all content, pictures, 3D models, and updates were done by me.
