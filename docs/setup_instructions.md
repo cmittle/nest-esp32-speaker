@@ -16,6 +16,9 @@
 11. Add as media player in Media Assistant
     * Media Assistant -> Settings -> Players -> Player Support -> Home Assistant MediaPlayers -> On Player Entities click on pull down menu, and select new device that you renamed above.
 12. Now go back to Players and you will see it on the list. Select it and review settings to make sure it's what you want. For example I clicked the "Enable Spotify Connect" on this speaker.
-9. Configure within HA / MA as desired.
+13. In Music Assistant turn on DSP. I've found adding +7dB get's it close to similar max volume as the original nest.
+14. Consider adding and turning on more filters and adjustments in DSP to improve sound quality. I have not done much more here yet.  I'm not strong at sound level adjustment so hopefully someone that is can help us make a DSP profile to share here that we can all use as a starting point.
+
+
 
 Note: See [troubleshooting.md](docs/troubleshooting.md) if you encounter problems.
