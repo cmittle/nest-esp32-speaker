@@ -11,7 +11,11 @@
 5. Check Devices Discovered and find it in the list and click on it
 6. Asked if you want to add to HA, choose YES
 7. Enter encription key here to complete this task.
-8. Add as media player in Media Assistant
+8. Place in location
+10. Go to ESPHome integration, find and rename with your preferred name
+11. Add as media player in Media Assistant
+    * Media Assistant -> Settings -> Players -> Player Support -> Home Assistant MediaPlayers -> On Player Entities click on pull down menu, and select new device that you renamed above.
+12. Now go back to Players and you will see it on the list. Select it and review settings to make sure it's what you want. For example I clicked the "Enable Spotify Connect" on this speaker.
 9. Configure within HA / MA as desired.
 
 Note: See [troubleshooting.md](docs/troubleshooting.md) if you encounter problems.
